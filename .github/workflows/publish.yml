@@ -1,0 +1,27 @@
+# Publishes a release from an "upload/<version>" branch, then deletes that branch.
+# The branch holds only the built apps, their checksums and the release notes, never source code.
+# Set up with the owner's approval so new versions publish without manual uploads.
+name: Publish release
+on:
+  push:
+    branches: ['upload/**']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read version
+        id: v
+        run: echo "version=${GITHUB_REF_NAME#upload/}" >> "$GITHUB_OUTPUT"
+      - name: Check the files against their checksums
+        run: cd files && sha256sum -c SHA256SUMS.txt
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          V: ${{ steps.v.outputs.version }}
+        run: |
+          gh release create "v$V" files/* --target main --title "PhoneLink Pro $V" --notes-file NOTES.md --latest
+      - name: Remove the upload branch
+        run: git push origin --delete "$GITHUB_REF_NAME"
