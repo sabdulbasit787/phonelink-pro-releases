@@ -27,6 +27,7 @@ Open **[Releases](../../releases/latest)** and download:
 
 **Files and clipboard**
 - Send files and whole folders both ways, with live progress. Drag and drop onto the window, or right-click a file › **Send to › PhoneLink Pro**.
+- Big files pause when Wi‑Fi drops and continue from where they stopped.
 - Shared clipboard for text and images. Login codes (OTP) from the phone go straight to the PC's clipboard.
 - **Send to PC** and **Open on PC** in the phone's Share menu.
 
@@ -35,17 +36,19 @@ Open **[Releases](../../releases/latest)** and download:
 - Text messages (SMS): read, reply and start new chats.
 - Calls: see who's calling, decline or reply with a text, browse call history and contacts, and call from the PC.
 - Photos and the phone's storage, browsable from the PC.
-- See and control the phone's screen with the mouse and keyboard.
+- See and control the phone's screen with the mouse and keyboard, hear its sound, open its apps, and record it to a video.
 - What's playing on the phone, with music controls.
 
 **PC from your phone**
 - Touchpad, keyboard and media remote. Lock the PC.
-- Wake the PC (Wake‑on‑LAN), see its battery, and see what's playing on it.
+- Presentation clicker with an on-screen laser pointer; volume keys change slides.
+- Wake the PC (Wake‑on‑LAN), make it beep to find it, see its battery and what's playing on it.
 
 **Everyday**
 - Find my phone (rings even on silent), battery and network at a glance, Do Not Disturb sync.
 - Several phones on one PC. Quick Settings tiles and a home-screen widget.
 - Light and dark themes that follow Windows and Android (Material You).
+- Updates itself from this page (every download is checked against its SHA‑256), and App lock with fingerprint or PIN on the phone.
 
 <p align="center">
   <img src="assets/notifications-light.png" width="49%" alt="Notifications page" />
