@@ -27,7 +27,7 @@ Open **[Releases](../../releases/latest)** and download:
 
 **Files and clipboard**
 - Send files and whole folders both ways, with live progress. Drag and drop onto the window, or right-click a file › **Send to › PhoneLink Pro**.
-- Big files pause when Wi‑Fi drops and continue from where they stopped.
+- Big files pause when Wi‑Fi drops and continue from where they stopped. Live speed and time left are shown.
 - Shared clipboard for text and images. Login codes (OTP) from the phone go straight to the PC's clipboard.
 - **Send to PC** and **Open on PC** in the phone's Share menu.
 
@@ -37,6 +37,7 @@ Open **[Releases](../../releases/latest)** and download:
 - Calls: see who's calling, decline or reply with a text, browse call history and contacts, and call from the PC.
 - Photos and the phone's storage, browsable from the PC.
 - See and control the phone's screen with the mouse and keyboard, hear its sound, open its apps, and record it to a video.
+- Use the phone's camera from the PC: live view, snapshots and full-quality photos.
 - What's playing on the phone, with music controls.
 
 **PC from your phone**
