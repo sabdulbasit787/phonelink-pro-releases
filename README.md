@@ -56,6 +56,12 @@ Open **[Releases](../../releases/latest)** and download:
   <img src="assets/transfers-light.png" width="49%" alt="Transfers page" />
 </p>
 
+### New in 1.11
+- **Folder sync:** new photos and videos in the phone folders you pick (Camera, Screenshots…) copy to the PC by themselves.
+- **Copy files across:** copy files in File Explorer and paste them on the phone, or copy a file on the phone and paste it on the PC.
+- **Full-screen touchpad** with three-finger gestures, plus more keyboard shortcuts.
+- **PC power from the phone:** screen off, sleep, restart, shut down (with a 30-second warning you can cancel).
+
 ## Private and secure
 
 - Everything stays on your own network. Nothing goes through the internet or a server.
