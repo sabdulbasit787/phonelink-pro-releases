@@ -15,6 +15,15 @@ jobs:
       - name: Read version
         id: v
         run: echo "version=${GITHUB_REF_NAME#upload/}" >> "$GITHUB_OUTPUT"
+      - name: Join files that were split to fit GitHub's 100 MB file limit
+        run: |
+          cd files
+          for first in *.part1; do
+            [ -e "$first" ] || continue
+            base="${first%.part1}"
+            cat $(ls "$base".part* | sort -V) > "$base"
+            rm "$base".part*
+          done
       - name: Check the files against their checksums
         run: cd files && sha256sum -c SHA256SUMS.txt
       - name: Create the release
