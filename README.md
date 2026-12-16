@@ -62,6 +62,9 @@ Open **[Releases](../../releases/latest)** and download:
 - You set a connection password on the PC. A phone needs that password (plus your approval the first time) to connect.
 - All traffic, files included, is encrypted end to end (AES‑256‑GCM with a key derived from your password).
 - Screen sharing and screen control only start when you allow them on the phone, every time.
+- Each message is numbered, so a recorded message can't be replayed. Web pages can't reach the link, and repeated wrong passwords pause new logins.
+- On the phone, the PC key is locked in Android's Keystore and left out of cloud backups. Passwords copied from a password manager are never synced.
+- Files received on the PC are marked as downloaded, so Windows warns before opening programs or macros from them.
 
 ## Set up
 
