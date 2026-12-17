@@ -56,6 +56,10 @@ Open **[Releases](../../releases/latest)** and download:
   <img src="assets/transfers-light.png" width="49%" alt="Transfers page" />
 </p>
 
+### New in 1.12
+- **Search everything:** one box on the PC (Ctrl+K) finds phone messages, contacts, photos, files and notifications.
+- **Motion:** liquid charging animation, shimmering placeholders while loading, numbers that roll to new values, and a live pulse on the phone while linked.
+
 ### New in 1.11
 - **Folder sync:** new photos and videos in the phone folders you pick (Camera, Screenshots…) copy to the PC by themselves.
 - **Copy files across:** copy files in File Explorer and paste them on the phone, or copy a file on the phone and paste it on the PC.
