@@ -56,6 +56,12 @@ Open **[Releases](../../releases/latest)** and download:
   <img src="assets/transfers-light.png" width="49%" alt="Transfers page" />
 </p>
 
+### New in 1.17
+- **Manage phone files:** rename, delete and create folders from the PC (it always asks before deleting; you can turn this off on the phone). Copy a whole folder as one ZIP.
+- **New on your phone:** Overview shows your latest camera photos, screenshots, downloads and WhatsApp files. Click one to preview it.
+- **Security:** a one-click fix if Windows Firewall blocks your phone, one-time codes are no longer saved, and clipboard history is kept for 7 days.
+- **Motion:** copied files fly to Transfers, and folders slide in as you open them.
+
 ### New in 1.16
 - **Preview phone files before copying:** pictures, videos (frames and length), PDFs (first pages), text files, music (cover and details) and app installers. Step through files with the arrow keys; **Open** copies a file and opens it in its app.
 - **Phone storage:** click a folder to open it, small pictures next to photos and videos, sort by name, date, size or type, a filter box, and hidden files tucked away.
