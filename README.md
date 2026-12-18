@@ -56,6 +56,10 @@ Open **[Releases](../../releases/latest)** and download:
   <img src="assets/transfers-light.png" width="49%" alt="Transfers page" />
 </p>
 
+### New in 1.16
+- **Preview phone files before copying:** pictures, videos (frames and length), PDFs (first pages), text files, music (cover and details) and app installers. Step through files with the arrow keys; **Open** copies a file and opens it in its app.
+- **Phone storage:** click a folder to open it, small pictures next to photos and videos, sort by name, date, size or type, a filter box, and hidden files tucked away.
+
 ### New in 1.15
 - **Phone screen:** screenshots and screen recordings (MP4) are saved in Downloads › PhoneLink Pro, with a **Show in folder** link. Drop files on the phone screen window to send them.
 - **Motion:** the tray icon glows when a phone connects or a file arrives, and the window opens with a smooth fade. Finished transfers show how long they took and the average speed.
