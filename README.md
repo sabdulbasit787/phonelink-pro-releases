@@ -56,6 +56,11 @@ Open **[Releases](../../releases/latest)** and download:
   <img src="assets/transfers-light.png" width="49%" alt="Transfers page" />
 </p>
 
+### New in 1.14
+- **Rebuilt in Rust:** the Windows app is now about 3 MB to download instead of about 100 MB, starts faster and uses less memory. Same screens and features.
+- **No admin needed:** installs for your Windows user only, without a permission prompt.
+- **Nothing to redo:** your password, settings and paired phones carry over, and the old version is removed automatically.
+
 ### New in 1.12
 - **Search everything:** one box on the PC (Ctrl+K) finds phone messages, contacts, photos, files and notifications.
 - **Motion:** liquid charging animation, shimmering placeholders while loading, numbers that roll to new values, and a live pulse on the phone while linked.
