@@ -56,6 +56,11 @@ Open **[Releases](../../releases/latest)** and download:
   <img src="assets/transfers-light.png" width="49%" alt="Transfers page" />
 </p>
 
+### New in 1.15
+- **Phone screen:** screenshots and screen recordings (MP4) are saved in Downloads › PhoneLink Pro, with a **Show in folder** link. Drop files on the phone screen window to send them.
+- **Motion:** the tray icon glows when a phone connects or a file arrives, and the window opens with a smooth fade. Finished transfers show how long they took and the average speed.
+- **Fixes:** notifications in the portable version, the tray menu no longer closes by itself, and a clear message if Windows can't read your saved password after an update.
+
 ### New in 1.14
 - **Rebuilt in Rust:** the Windows app is now about 3 MB to download instead of about 100 MB, starts faster and uses less memory. Same screens and features.
 - **No admin needed:** installs for your Windows user only, without a permission prompt.
