@@ -56,6 +56,12 @@ Open **[Releases](../../releases/latest)** and download:
   <img src="assets/transfers-light.png" width="49%" alt="Transfers page" />
 </p>
 
+### New in 1.18
+- **Storage space:** see how full your phone is and **what's using space**, folder by folder, largest first.
+- **Search the whole phone** by file name, not just the open folder.
+- **Edit on PC:** open a phone file (Word, Excel, a photo…) in its PC app; every time you save, the change goes back to the phone.
+- **Keyboard:** Delete, F2 to rename, Ctrl+A, Ctrl+C to copy to the PC.
+
 ### New in 1.17
 - **Manage phone files:** rename, delete and create folders from the PC (it always asks before deleting; you can turn this off on the phone). Copy a whole folder as one ZIP.
 - **New on your phone:** Overview shows your latest camera photos, screenshots, downloads and WhatsApp files. Click one to preview it.
