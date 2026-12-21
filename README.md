@@ -56,6 +56,9 @@ Open **[Releases](../../releases/latest)** and download:
   <img src="assets/transfers-light.png" width="49%" alt="Transfers page" />
 </p>
 
+### New in 1.19
+- **4-digit PIN:** use a quick PIN instead of a password (Settings › Connection password › 4-digit PIN). The phone shows a number keypad. A password is still the safer choice on shared Wi‑Fi.
+
 ### New in 1.18
 - **Storage space:** see how full your phone is and **what's using space**, folder by folder, largest first.
 - **Search the whole phone** by file name, not just the open folder.
